@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Form Pendaftaran HIMATIK</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkred;
+        }
+
+        table {
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        td {
+            padding: 8px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 5px;
+        }
+
+        .btn {
+            background: darkred;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Form Pendaftaran HIMATIK</h1>
+
+    <form>
+        <table border="1">
+            <tr>
+                <td>Nama Lengkap</td>
+                <td><input type="text" name="nama" required></td>
+            </tr>
+
+            <tr>
+                <td>NIM</td>
+                <td><input type="number" name="nim"></td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+
+            <tr>
+                <td>Password</td>
+                <td><input type="password" name="password"></td>
+            </tr>
+
+            <tr>
+                <td>Tanggal Lahir</td>
+                <td><input type="date" name="ttl"></td>
+            </tr>
+
+            <tr>
+                <td>Jenis Kelamin</td>
+                <td>
+                    <input type="radio" name="jk"> Laki-laki
+                    <input type="radio" name="jk"> Perempuan
+                </td>
+            </tr>
+
+            <tr>
+                <td>Hobi</td>
+                <td>
+                    <input type="checkbox"> Coding
+                    <input type="checkbox"> Gaming
+                    <input type="checkbox"> Desain
+                </td>
+            </tr>
+
+            <tr>
+                <td>Program Studi</td>
+                <td>
+                    <select>
+                        <option>Teknik Informatika</option>
+                        <option>Sistem Informasi</option>
+                        <option>Teknologi Informasi</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Upload Foto</td>
+                <td><input type="file"></td>
+            </tr>
+
+            <tr>
+                <td>Warna Favorit</td>
+                <td><input type="color"></td>
+            </tr>
+
+            <tr>
+                <td>Range Skill (0-100)</td>
+                <td><input type="range" min="0" max="100"></td>
+            </tr>
+
+            <tr>
+                <td>Motivasi</td>
+                <td><textarea rows="4"></textarea></td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <button type="submit" class="btn">Daftar</button>
+                    <button type="reset" class="btn">Reset</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <!-- CANVAS -->
+    <h2 style="text-align:center;">Canvas Logo HIMATIK</h2>
+    <canvas id="myCanvas" width="200" height="100" style="border:1px solid black; display:block; margin:auto;"></canvas>
+
+    <script>
+        var c = document.getElementById("myCanvas");
+        var ctx = c.getContext("2d");
+        ctx.fillStyle = "red";
+        ctx.fillRect(20, 20, 150, 60);
+        ctx.fillStyle = "white";
+        ctx.font = "20px Arial";
+        ctx.fillText("HIMATIK", 40, 55);
+    </script>
+
+    <!-- SVG -->
+    <h2 style="text-align:center;">SVG Logo</h2>
+    <svg width="200" height="100" style="display:block; margin:auto;">
+        <rect width="200" height="100" fill="darkred" />
+        <circle cx="100" cy="50" r="30" fill="white" />
+        <text x="70" y="55" fill="darkred" font-size="14">TIK</text>
+    </svg>
+
+</body>
+
+</html>
